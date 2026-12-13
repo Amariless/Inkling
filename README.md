@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Windows-Setup.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=4f7cff&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
-  <a href="https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=4f7cff&logo=linux&logoColor=white" alt="Download for Linux"></a>
+  <a href="https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Windows-Setup.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=4f7cff&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
+  <a href="https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=4f7cff&logo=linux&logoColor=white" alt="Download for Linux"></a>
 </p>
 
 <p align="center">
@@ -124,14 +124,14 @@ Changed your mind? <kbd>Ctrl</kbd>+<kbd>Z</kbd> turns the formatting back into p
 
 | System | Download | Notes |
 |---|---|---|
-| **Windows** | [Installer (.exe)](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Windows-Setup.exe) | Windows 10 or 11. If SmartScreen shows up, choose *More info → Run anyway*. The installer isn't signed with a paid certificate. |
-| **Windows, portable** | [Zip](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Windows-portable.zip) | Nothing to install. Put an empty file named `portable` next to `inkling.exe` and your notes are saved in that same folder. |
-| **Windows on ARM** | [Installer (.exe)](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Windows-ARM64-Setup.exe) | Snapdragon and other ARM64 PCs. |
-| **Linux** | [AppImage](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Linux-x86_64.AppImage) | 64-bit PCs, practically any distribution. Make it executable (`chmod +x`) and open it; it updates itself. |
-| **Linux, ARM64** | [AppImage](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Linux-aarch64.AppImage) | Raspberry Pi 4/5 and ARM laptops, with Ubuntu 24.04, Debian 13, Raspberry Pi OS (Debian 13) or newer. |
-| **Debian, Ubuntu** | [.deb](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Debian-Ubuntu-amd64.deb) | Debian 13, Ubuntu 25.04 or newer. |
-| **Fedora** | [.rpm](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Fedora-x86_64.rpm) | Fedora 44 or newer. |
-| **Flatpak** | [Bundle](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.0/Inkling-1.3.0-Linux-x86_64.flatpak) | `flatpak install --user Inkling-*.flatpak` (the KDE runtime comes from Flathub). |
+| **Windows** | [Installer (.exe)](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Windows-Setup.exe) | Windows 10 or 11. If SmartScreen shows up, choose *More info → Run anyway*. The installer isn't signed with a paid certificate. |
+| **Windows, portable** | [Zip](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Windows-portable.zip) | Nothing to install. Put an empty file named `portable` next to `inkling.exe` and your notes are saved in that same folder. |
+| **Windows on ARM** | [Installer (.exe)](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Windows-ARM64-Setup.exe) | Snapdragon and other ARM64 PCs. |
+| **Linux** | [AppImage](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Linux-x86_64.AppImage) | 64-bit PCs, practically any distribution. Make it executable (`chmod +x`) and open it; it updates itself. |
+| **Linux, ARM64** | [AppImage](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Linux-aarch64.AppImage) | Raspberry Pi 4/5 and ARM laptops, with Ubuntu 24.04, Debian 13, Raspberry Pi OS (Debian 13) or newer. |
+| **Debian, Ubuntu** | [.deb](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Debian-Ubuntu-amd64.deb) | Debian 13, Ubuntu 25.04 or newer. |
+| **Fedora** | [.rpm](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Fedora-x86_64.rpm) | Fedora 44 or newer. |
+| **Flatpak** | [Bundle](https://github.com/Amariless/Inkling-releases/releases/download/v1.3.1/Inkling-1.3.1-Linux-x86_64.flatpak) | `flatpak install --user Inkling-*.flatpak` (the KDE runtime comes from Flathub). |
 
 Every file is listed with its SHA-256 in `SHA256SUMS.txt` on the release page. There's no macOS version yet. Older versions and release notes are on the [Releases](https://github.com/Amariless/Inkling-releases/releases) page.
 
