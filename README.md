@@ -110,9 +110,9 @@ Open the [latest release](https://github.com/Amariless/Inkling/releases/latest) 
 | Your system | File to download | How to install |
 |:---|:---|:---|
 | **Windows 10 or 11** | the `Windows-Setup.exe` installer, or the `Windows-portable.zip` | Run the installer. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu 24.04, Linux Mint 22, Debian 13** or newer | `Inkling-1.4.1-Debian-Ubuntu-amd64.deb` | `sudo apt install ./Inkling-1.4.1-Debian-Ubuntu-amd64.deb` |
-| **Fedora, openSUSE Tumbleweed** | `Inkling-1.4.1-Fedora-x86_64.rpm` | `sudo dnf install ./Inkling-1.4.1-Fedora-x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Inkling-1.4.1-Fedora-x86_64.rpm` |
-| **Any other Linux** | `Inkling-1.4.1-Linux-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. Spell-check dictionaries come inside. |
+| **Ubuntu 24.04, Linux Mint 22, Debian 13** or newer | `Inkling-1.4.2-Debian-Ubuntu-amd64.deb` | `sudo apt install ./Inkling-1.4.2-Debian-Ubuntu-amd64.deb` |
+| **Fedora, openSUSE Tumbleweed** | `Inkling-1.4.2-Fedora-x86_64.rpm` | `sudo dnf install ./Inkling-1.4.2-Fedora-x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Inkling-1.4.2-Fedora-x86_64.rpm` |
+| **Any other Linux** | `Inkling-1.4.2-Linux-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. Spell-check dictionaries come inside. |
 
 </div>
 
