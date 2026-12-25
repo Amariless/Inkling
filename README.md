@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Inkling/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Inkling?label=version&color=4f7cff" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Inkling/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Inkling.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Windows_|_Linux-3d444d" alt="Windows and Linux">
 </p>
