@@ -98,6 +98,7 @@ It never loses what you write. Every note is saved to disk moments after you sto
 - Two high contrast themes, picked automatically when your desktop asks for high contrast.
 - Short crash reports saved on your computer, never your text.
 - Make Inkling the app for text and Markdown files right from the welcome.
+- The version history window fits on small screens (1.4.2).
 
 </details>
 
