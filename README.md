@@ -100,7 +100,7 @@ It never loses what you write. Every note is saved to disk moments after you sto
 - Make Inkling the app for text and Markdown files right from the welcome.
 - Nothing you write is lost with a full disk or when you close many notes at once (1.4.3).
 - Saving a Markdown file only changes the lines you edited, and Inkling asks before saving over a file another program changed (1.4.3).
-- Long Markdown notes open at once (1.4.3).
+- Long Markdown notes open at once (1.4.3), and huge paragraphs several times faster (1.4.4).
 - The version history window fits on small screens (1.4.2).
 
 </details>
