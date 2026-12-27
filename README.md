@@ -27,6 +27,12 @@ It never loses what you write. Every note is saved to disk moments after you sto
 
 ## Highlights
 
+<p align="center">
+  <img src="docs/06-code.png" alt="A Python file with its colors and line numbers, and a list of suggestions after typing a dot" width="100%">
+</p>
+
+**Code too.** More than 170 languages with their colors, line numbers and indentation, at any size. Suggestions appear while you type, brackets and quotes close by themselves, and <kbd>Ctrl</kbd>+<kbd>/</kbd> comments lines. Notes work as before.
+
 <table>
 <tr>
 <td width="50%"><img src="docs/02-dusk-outline.png" alt="The Dusk theme with the outline panel listing the note's headings"></td>
@@ -89,6 +95,17 @@ It never loses what you write. Every note is saved to disk moments after you sto
 </details>
 
 <details>
+<summary><b>What's new in 1.5</b></summary>
+<br>
+
+- Files of code open with their colors, line numbers and indentation, in more than 170 languages and at any size.
+- Suggestions while you type: the words of the language, the names in the file and, after a dot, methods and fields. <kbd>Tab</kbd> accepts one; <kbd>Enter</kbd> is always a new line unless you picked one with the arrows.
+- Brackets and quotes close by themselves, and <kbd>Ctrl</kbd>+<kbd>/</kbd> comments lines.
+- Preferences: dimming the rest of the text shows its choices and keeps them.
+
+</details>
+
+<details>
 <summary><b>What's new in 1.4</b></summary>
 <br>
 
@@ -114,9 +131,9 @@ Open the [latest release](https://github.com/Amariless/Inkling/releases/latest) 
 | Your system | File to download | How to install |
 |:---|:---|:---|
 | **Windows 10 or 11** | the `Windows-Setup.exe` installer, or the `Windows-portable.zip` | Run the installer. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu 24.04, Linux Mint 22, Debian 13** or newer | `Inkling-1.4.4-Debian-Ubuntu-amd64.deb` | `sudo apt install ./Inkling-1.4.4-Debian-Ubuntu-amd64.deb` |
-| **Fedora, openSUSE Tumbleweed** | `Inkling-1.4.4-Fedora-x86_64.rpm` | `sudo dnf install ./Inkling-1.4.4-Fedora-x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Inkling-1.4.4-Fedora-x86_64.rpm` |
-| **Any other Linux** | `Inkling-1.4.4-Linux-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. Spell-check dictionaries come inside. |
+| **Ubuntu 24.04, Linux Mint 22, Debian 13** or newer | `Inkling-1.5.0-Debian-Ubuntu-amd64.deb` | `sudo apt install ./Inkling-1.5.0-Debian-Ubuntu-amd64.deb` |
+| **Fedora, openSUSE Tumbleweed** | `Inkling-1.5.0-Fedora-x86_64.rpm` | `sudo dnf install ./Inkling-1.5.0-Fedora-x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./Inkling-1.5.0-Fedora-x86_64.rpm` |
+| **Any other Linux** | `Inkling-1.5.0-Linux-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. Spell-check dictionaries come inside. |
 
 </div>
 
